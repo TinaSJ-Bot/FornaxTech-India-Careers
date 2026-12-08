@@ -4,792 +4,834 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#29264f">
 <title>FornaxTech India Careers</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
 <style>
 :root {
-  --navy: #29264f;
-  --blue: #00a9d6;
-  --orange: #ef4b25;
-  --light: #f5f7fb;
-  --text: #33364b;
-  --muted: #687087;
-  --white: #ffffff;
+  --navy:#29264f;
+  --blue:#00a9d6;
+  --orange:#ef4b25;
+  --ink:#24243a;
+  --muted:#697386;
+  --light:#f5f7fb;
+  --white:#ffffff;
+  --line:#e5e8f0;
 }
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  margin: 0;
-  font-family: 'Manrope', Arial, sans-serif;
-  color: var(--text);
-  background: var(--white);
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--ink);
+  background:var(--light);
+  line-height:1.6;
 }
-button, input, select, textarea { font: inherit; }
-button { cursor: pointer; }
-a { text-decoration: none; color: inherit; }
-
-header {
-  position: sticky;
-  top: 0;
-  z-index: 20;
-  background: white;
-  border-bottom: 1px solid #e9eaf0;
+button,input,select{font:inherit}
+button{cursor:pointer}
+.wrap{width:min(1160px,calc(100% - 36px));margin:auto}
+header{
+  background:white;
+  position:sticky;
+  top:0;
+  z-index:10;
+  border-bottom:1px solid var(--line);
 }
-.nav {
-  max-width: 1180px;
-  margin: auto;
-  padding: 15px 24px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
+.nav{
+  min-height:76px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
 }
-.logo { width: 185px; max-height: 58px; object-fit: contain; }
-.nav-links { display: flex; align-items: center; gap: 28px; }
-.nav-links a { font-size: 14px; font-weight: 700; color: var(--navy); }
-.nav-links a:hover { color: var(--blue); }
-.nav-apply {
-  background: var(--orange);
-  color: white !important;
-  padding: 11px 19px;
-  border-radius: 7px;
+.logo{width:190px;height:auto;object-fit:contain}
+.navlinks{display:flex;gap:25px;align-items:center}
+.navlinks a{
+  color:var(--navy);
+  text-decoration:none;
+  font-size:14px;
+  font-weight:600;
 }
-
-.hero {
-  background: linear-gradient(120deg, #29264f 0%, #343b72 65%, #087fa8 100%);
-  color: white;
-  padding: 90px 24px 85px;
+.primary{
+  background:var(--orange);
+  color:white;
+  border:0;
+  padding:12px 19px;
+  border-radius:8px;
+  font-weight:700;
 }
-.hero-inner { max-width: 1180px; margin: auto; }
-.eyebrow {
-  color: #71dafa;
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 2px;
+.primary:hover{background:#d83c1c}
+.hero{
+  background:linear-gradient(120deg,var(--navy),#414078);
+  color:white;
+  padding:75px 0;
 }
-.hero h1 {
-  max-width: 760px;
-  font-size: clamp(36px, 5vw, 62px);
-  line-height: 1.12;
-  margin: 18px 0;
+.hero-inner{
+  display:grid;
+  grid-template-columns:1.4fr .8fr;
+  align-items:center;
+  gap:35px;
 }
-.hero h1 span { color: #62d5f3; }
-.hero p {
-  max-width: 620px;
-  line-height: 1.8;
-  color: #e4e8fa;
-  font-size: 16px;
+.eyebrow{
+  color:#75e4f7;
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:2px;
 }
-.hero-button {
-  display: inline-block;
-  margin-top: 20px;
-  padding: 14px 23px;
-  background: var(--orange);
-  color: white;
-  border-radius: 7px;
-  font-weight: 800;
+.hero h1{
+  font-size:clamp(36px,5vw,57px);
+  line-height:1.12;
+  margin:15px 0;
 }
-.hero-button:hover, .nav-apply:hover { background: #d83e1c; }
-
-section { padding: 70px 24px; }
-.section-inner { max-width: 1180px; margin: auto; }
-.section-heading { text-align: center; margin-bottom: 35px; }
-.section-heading h2 {
-  color: var(--navy);
-  font-size: clamp(27px, 4vw, 38px);
-  margin: 0 0 12px;
+.hero h1 span{color:#5cdbef}
+.hero p{color:#e2e4f0;max-width:620px}
+.hero-card{
+  background:#ffffff12;
+  border:1px solid #ffffff30;
+  border-radius:18px;
+  padding:27px;
 }
-.section-heading p { color: var(--muted); margin: 0; line-height: 1.7; }
-
-.jobs-section { background: var(--light); }
-.filters {
-  display: grid;
-  grid-template-columns: 1fr 230px;
-  gap: 14px;
-  margin-bottom: 28px;
+.hero-card h3{margin-top:0}
+.hero-card p{font-size:14px}
+.hero-stats{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+  margin-top:20px;
 }
-.filters input, .filters select {
-  width: 100%;
-  padding: 15px;
-  border: 1px solid #dfe3ec;
-  background: white;
-  border-radius: 8px;
-  outline: none;
+.stat{
+  padding:13px;
+  border-radius:10px;
+  background:#ffffff12;
 }
-.filters input:focus, .filters select:focus { border-color: var(--blue); }
-
-.job-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
+.stat strong{display:block;font-size:23px}
+.stat small{color:#e0e3f1}
+section{padding:55px 0}
+.section-title{text-align:center;margin-bottom:30px}
+.section-title small{
+  color:var(--blue);
+  font-weight:800;
+  letter-spacing:2px;
 }
-.job-card {
-  background: white;
-  padding: 25px;
-  border: 1px solid #e7e9f0;
-  border-radius: 13px;
-  display: flex;
-  flex-direction: column;
-  min-height: 255px;
-  box-shadow: 0 5px 18px rgba(30,35,70,.04);
-  transition: transform .2s, box-shadow .2s;
+.section-title h2{
+  font-size:32px;
+  color:var(--navy);
+  margin:8px 0;
 }
-.job-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 12px 25px rgba(30,35,70,.09);
+.section-title p{color:var(--muted);margin:0}
+.filters{
+  display:grid;
+  grid-template-columns:2fr 1fr 1fr;
+  gap:12px;
+  padding:17px;
+  background:white;
+  border:1px solid var(--line);
+  border-radius:13px;
+  margin-bottom:22px;
 }
-.job-type {
-  display: inline-block;
-  color: #087fa8;
-  background: #e8f8fc;
-  font-size: 11px;
-  font-weight: 800;
-  padding: 6px 10px;
-  border-radius: 20px;
-  width: fit-content;
+.filters input,.filters select{
+  width:100%;
+  padding:13px;
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:white;
+  color:var(--ink);
+  outline:none;
 }
-.job-card h3 { color: var(--navy); font-size: 19px; margin: 16px 0 10px; }
-.job-card p { color: var(--muted); font-size: 13px; line-height: 1.7; }
-.job-meta { color: #555d72; font-size: 12px; margin: 5px 0 18px; }
-.job-actions { display: flex; gap: 10px; margin-top: auto; }
-.btn {
-  border: 0;
-  border-radius: 7px;
-  padding: 11px 14px;
-  font-size: 12px;
-  font-weight: 800;
+.filters input:focus,.filters select:focus{
+  border-color:var(--blue);
 }
-.btn-outline { background: #edf9fc; color: #087fa8; }
-.btn-primary { background: var(--orange); color: white; }
-.btn:hover { opacity: .88; }
-.no-results {
-  display: none;
-  text-align: center;
-  color: var(--muted);
-  padding: 35px;
-  background: white;
-  border-radius: 10px;
+.job-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:18px;
 }
-
-.about-section { background: white; }
-.about-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 45px;
-  align-items: center;
+.job-card{
+  background:white;
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:23px;
+  display:flex;
+  flex-direction:column;
+  box-shadow:0 5px 20px #29264f09;
+  transition:.2s;
 }
-.about-grid h2 { color: var(--navy); font-size: 34px; }
-.about-grid p { color: var(--muted); line-height: 1.9; }
-.about-highlight {
-  background: #f0faff;
-  border-left: 5px solid var(--blue);
-  padding: 28px;
-  border-radius: 8px;
-  color: var(--navy);
-  line-height: 1.8;
-  font-weight: 700;
+.job-card:hover{
+  transform:translateY(-3px);
+  border-color:var(--blue);
+  box-shadow:0 12px 28px #29264f12;
 }
-
-footer {
-  background: var(--navy);
-  color: white;
-  padding: 38px 24px;
+.job-category{
+  display:inline-block;
+  width:max-content;
+  background:#e8f9fc;
+  color:#087b98;
+  border-radius:30px;
+  padding:5px 10px;
+  font-size:11px;
+  font-weight:800;
 }
-.footer-inner {
-  max-width: 1180px;
-  margin: auto;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-  flex-wrap: wrap;
+.job-card h3{
+  color:var(--navy);
+  font-size:20px;
+  line-height:1.35;
+  margin:15px 0 8px;
 }
-.footer-inner p { color: #d7d8e7; font-size: 13px; }
-.footer-inner a { color: #75dcf7; }
-
-/* Pop-up windows */
-.modal {
-  display: none;
-  position: fixed;
-  inset: 0;
-  z-index: 100;
-  background: rgba(14, 17, 38, .72);
-  padding: 20px;
-  align-items: center;
-  justify-content: center;
+.job-meta{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:9px 0 14px;
 }
-.modal.open { display: flex; }
-.modal-dialog {
-  background: white;
-  width: 100%;
-  max-width: 720px;
-  max-height: 90vh;
-  overflow-y: auto;
-  overscroll-behavior: contain;
-  border-radius: 14px;
-  position: relative;
-  padding: 32px;
-  box-shadow: 0 20px 60px rgba(0,0,0,.25);
-  scrollbar-width: thin;
-  scrollbar-color: #aab3c5 #f0f2f6;
+.job-meta span{
+  background:#f1f3f8;
+  color:#596174;
+  padding:5px 9px;
+  border-radius:6px;
+  font-size:11px;
 }
-.modal-dialog::-webkit-scrollbar { width: 9px; }
-.modal-dialog::-webkit-scrollbar-track { background: #f0f2f6; border-radius: 10px; }
-.modal-dialog::-webkit-scrollbar-thumb { background: #aab3c5; border-radius: 10px; }
-.modal-close {
-  position: sticky;
-  top: 0;
-  float: right;
-  border: 0;
-  background: #eef0f5;
-  color: var(--navy);
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  font-size: 22px;
-  z-index: 2;
+.job-card p{
+  color:var(--muted);
+  font-size:14px;
+  margin:0 0 16px;
 }
-.modal-dialog h2 { color: var(--navy); margin: 12px 40px 10px 0; }
-.modal-dialog h3 { color: var(--navy); margin-top: 25px; }
-.modal-dialog p, .modal-dialog li {
-  color: #596176;
-  line-height: 1.8;
-  font-size: 14px;
+.job-card ul{
+  color:#596174;
+  font-size:13px;
+  padding-left:19px;
+  margin:0 0 20px;
 }
-.modal-dialog ul { padding-left: 22px; }
-.modal-subtitle { color: #0783a9 !important; font-weight: 800; }
-
-.application-form {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 15px;
-  margin-top: 22px;
+.job-card li{margin:4px 0}
+.job-actions{
+  display:flex;
+  gap:10px;
+  margin-top:auto;
+  padding-top:17px;
+  border-top:1px solid var(--line);
 }
-.form-field { display: flex; flex-direction: column; gap: 7px; }
-.form-field.full { grid-column: 1 / -1; }
-.form-field label { font-size: 12px; font-weight: 800; color: var(--navy); }
-.form-field input, .form-field select, .form-field textarea {
-  width: 100%;
-  padding: 12px;
-  border: 1px solid #dce1eb;
-  border-radius: 7px;
-  background: #fbfcfe;
+.secondary{
+  flex:1;
+  padding:11px;
+  border:1px solid var(--navy);
+  border-radius:8px;
+  background:white;
+  color:var(--navy);
+  font-weight:700;
 }
-.form-field input:focus, .form-field select:focus, .form-field textarea:focus {
-  outline: none;
-  border-color: var(--blue);
+.apply-btn{
+  flex:1;
+  padding:11px;
+  border:0;
+  border-radius:8px;
+  background:var(--orange);
+  color:white;
+  font-weight:700;
 }
-.form-note { font-size: 11px !important; color: #7a8192 !important; }
-.submit-button {
-  grid-column: 1 / -1;
-  background: var(--orange);
-  color: white;
-  border: 0;
-  padding: 15px;
-  border-radius: 8px;
-  font-weight: 800;
+.secondary:hover{background:#f1f1fa}
+.apply-btn:hover{background:#d83c1c}
+.empty{
+  display:none;
+  grid-column:1/-1;
+  text-align:center;
+  padding:35px;
+  background:white;
+  border:1px dashed var(--line);
+  border-radius:12px;
 }
-#lwdField[hidden] { display: none; }
-
-@media (max-width: 850px) {
-  .job-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .about-grid { grid-template-columns: 1fr; }
+.info-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:16px;
 }
-@media (max-width: 600px) {
-  .nav { padding: 12px 16px; flex-wrap: wrap; }
-  .logo { width: 150px; }
-  .nav-links { gap: 14px; }
-  .nav-links a { font-size: 12px; }
-  .hero { padding: 65px 20px; }
-  section { padding: 52px 18px; }
-  .filters, .job-grid, .application-form { grid-template-columns: 1fr; }
-  .form-field.full, .submit-button { grid-column: auto; }
-  .modal { padding: 10px; }
-  .modal-dialog { padding: 22px 18px; max-height: 94vh; }
+.info-card{
+  padding:23px;
+  background:white;
+  border:1px solid var(--line);
+  border-radius:12px;
+}
+.info-card h3{color:var(--navy);margin-top:0}
+.info-card p{color:var(--muted);font-size:14px}
+footer{
+  background:var(--navy);
+  color:white;
+  padding:30px 0;
+  margin-top:25px;
+}
+.footer-inner{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+}
+footer p{font-size:13px;color:#d9d9e8}
+footer a{color:#70e0f3}
+.modal-backdrop{
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:50;
+  background:#15152bd9;
+  padding:18px;
+  overflow-y:auto;
+  align-items:center;
+  justify-content:center;
+}
+.modal-backdrop.show{display:flex}
+.modal{
+  width:min(850px,100%);
+  max-height:92vh;
+  overflow-y:auto;
+  background:white;
+  border-radius:16px;
+  padding:27px;
+  box-shadow:0 20px 70px #0004;
+}
+.modal-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:15px;
+  border-bottom:1px solid var(--line);
+  padding-bottom:16px;
+}
+.modal h2{color:var(--navy);margin:0}
+.close{
+  border:0;
+  background:#f0f1f6;
+  border-radius:8px;
+  padding:8px 13px;
+  color:var(--navy);
+  font-weight:700;
+}
+.jd-content{padding:15px 0}
+.jd-content h3{color:var(--navy);font-size:16px;margin:20px 0 7px}
+.jd-content p,.jd-content li{color:#596174;font-size:14px}
+.jd-content ul{padding-left:21px}
+.modal-footer{
+  display:flex;
+  justify-content:flex-end;
+  gap:10px;
+  border-top:1px solid var(--line);
+  padding-top:17px;
+}
+.tally-modal{width:min(760px,100%);padding:18px}
+.tally-frame{
+  display:block;
+  width:100%;
+  height:780px;
+  border:0;
+  border-radius:8px;
+  margin-top:15px;
+  background:white;
+}
+.tally-note{
+  color:var(--muted);
+  font-size:12px;
+  margin:8px 0 0;
+}
+@media(max-width:800px){
+  .hero-inner{grid-template-columns:1fr}
+  .job-grid{grid-template-columns:1fr}
+  .info-grid{grid-template-columns:1fr}
+  .filters{grid-template-columns:1fr}
+}
+@media(max-width:520px){
+  .nav{min-height:65px}
+  .logo{width:145px}
+  .navlinks{display:none}
+  .hero{padding:48px 0}
+  section{padding:40px 0}
+  .job-actions{flex-direction:column}
+  .footer-inner{align-items:flex-start;flex-direction:column}
+  .modal{padding:18px}
+  .tally-frame{height:720px}
 }
 </style>
 </head>
 
 <body>
-
 <header>
-  <nav class="nav">
+  <div class="wrap nav">
     <a href="#home" aria-label="FornaxTech home">
       <img class="logo"
         src="https://fornaxtech.com/wp-content/uploads/2026/05/fornaxtech-logo-footer-v3.webp"
-        alt="FornaxTech official logo">
+        alt="FornaxTech">
     </a>
-    <div class="nav-links">
+    <nav class="navlinks">
+      <a href="#home">Home</a>
       <a href="#jobs">Open Positions</a>
       <a href="#about">About Us</a>
-      <a class="nav-apply" href="#jobs">Explore Jobs</a>
-    </div>
-  </nav>
+      <a href="#how">How to Apply</a>
+    </nav>
+    <a class="primary" href="#jobs" style="text-decoration:none">Explore Jobs</a>
+  </div>
 </header>
 
 <main>
 <section class="hero" id="home">
-  <div class="hero-inner">
-    <div class="eyebrow">FORNAXTECH INDIA CAREERS</div>
-    <h1>Accelerate your journey.<br><span>Build your future.</span></h1>
-    <p>
-      Discover exciting opportunities, work with talented people,
-      and take the next step in your professional journey with FornaxTech.
-    </p>
-    <a class="hero-button" href="#jobs">Explore Open Positions →</a>
+  <div class="wrap hero-inner">
+    <div>
+      <div class="eyebrow">FORNAXTECH INDIA CAREERS</div>
+      <h1>Find your next <span>opportunity.</span></h1>
+      <p>
+        Build your future with FornaxTech. Explore technology opportunities,
+        share your experience and take the next step in your career.
+      </p>
+      <div style="margin-top:25px">
+        <a class="primary" href="#jobs" style="text-decoration:none">View Open Positions</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>Build something meaningful.</h3>
+      <p>
+        Discover opportunities across ServiceNow and Appian.
+        We look forward to learning about your experience.
+      </p>
+      <div class="hero-stats">
+        <div class="stat"><strong>7</strong><small>Open roles</small></div>
+        <div class="stat"><strong>2</strong><small>Technology areas</small></div>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="jobs-section" id="jobs">
-  <div class="section-inner">
-    <div class="section-heading">
-      <h2>Find Your Next Opportunity</h2>
-      <p>Explore our current openings and find a role that matches your skills.</p>
+<section id="jobs">
+  <div class="wrap">
+    <div class="section-title">
+      <small>CAREER OPPORTUNITIES</small>
+      <h2>Current Job Openings</h2>
+      <p>Find a role that matches your skills and experience.</p>
     </div>
 
     <div class="filters">
-      <input id="jobSearch" type="search" placeholder="Search by job title or skill...">
+      <input id="searchInput" type="search"
+        placeholder="Search job title, skills or keywords...">
+      <select id="categoryFilter">
+        <option value="">All Categories</option>
+        <option value="ServiceNow">ServiceNow</option>
+        <option value="Appian">Appian</option>
+      </select>
       <select id="locationFilter">
         <option value="">All Locations</option>
         <option value="Bangalore">Bangalore</option>
         <option value="Hyderabad">Hyderabad</option>
+        <option value="India">India</option>
       </select>
     </div>
 
-    <div class="job-grid" id="jobGrid"></div>
-    <div class="no-results" id="noResults">No matching jobs found. Please try another search.</div>
+    <div class="job-grid" id="jobGrid">
+      <div class="empty" id="emptyMessage">
+        No matching jobs found. Try another search.
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="about-section" id="about">
-  <div class="section-inner about-grid">
-    <div>
-      <div class="eyebrow">GROW WITH FORNAXTECH</div>
-      <h2>Bring your talent. Create your future.</h2>
-      <p>
-        At FornaxTech, we connect skilled professionals with opportunities
-        where they can contribute, learn, and grow. Explore our openings
-        and take the next step in your career.
-      </p>
+<section id="about" style="background:white">
+  <div class="wrap">
+    <div class="section-title">
+      <small>WHY FORNAXTECH</small>
+      <h2>Grow with us</h2>
+      <p>Explore opportunities to contribute, learn and grow.</p>
     </div>
-    <div class="about-highlight">
-      Your skills can make a difference. Find an opportunity that lets
-      you do meaningful work and grow with a team that values talent.
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>Meaningful Work</h3>
+        <p>Work on technology opportunities that make a difference to businesses and their customers.</p>
+      </div>
+      <div class="info-card">
+        <h3>Technology Careers</h3>
+        <p>Explore specialist opportunities across ServiceNow and Appian technologies.</p>
+      </div>
+      <div class="info-card">
+        <h3>Career Growth</h3>
+        <p>Bring your experience, develop your skills and take the next step in your career.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="section-title">
+      <small>APPLICATION PROCESS</small>
+      <h2>How to Apply</h2>
+    </div>
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>01. Explore</h3>
+        <p>Browse the open positions and read the full job description.</p>
+      </div>
+      <div class="info-card">
+        <h3>02. Apply</h3>
+        <p>Click Apply Now on the role that interests you and complete the application form.</p>
+      </div>
+      <div class="info-card">
+        <h3>03. Connect</h3>
+        <p>Our recruitment team will review your application and contact you if your profile matches the opportunity.</p>
+      </div>
     </div>
   </div>
 </section>
 </main>
 
 <footer>
-  <div class="footer-inner">
+  <div class="wrap footer-inner">
     <div>
-      <strong>FornaxTech India Careers</strong>
-      <p>Explore opportunities. Build your future.</p>
+      <strong>FornaxTech | India Careers</strong>
+      <p>Explore your next career opportunity with FornaxTech.</p>
     </div>
-    <div>
-      <p>Recruitment enquiries: <a href="mailto:tina.sj@fornaxtech.com">tina.sj@fornaxtech.com</a></p>
-      <p>© <span id="year"></span> FornaxTech. All rights reserved.</p>
-    </div>
+    <p>© <span id="year"></span> FornaxTech. All rights reserved.</p>
   </div>
 </footer>
 
-<!-- Job description window -->
-<div class="modal" id="jobModal" role="dialog" aria-modal="true" aria-labelledby="jobTitle">
-  <div class="modal-dialog">
-    <button class="modal-close" type="button" data-close="jobModal" aria-label="Close">×</button>
-    <div class="eyebrow">FORNAXTECH CAREERS</div>
-    <h2 id="jobTitle"></h2>
-    <p class="modal-subtitle" id="jobMeta"></p>
-    <div id="jobDescription"></div>
-    <button class="btn btn-primary" id="applyFromJD" type="button">Apply for this role →</button>
+<!-- FULL JOB DESCRIPTION WINDOW -->
+<div class="modal-backdrop" id="jdBackdrop">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="jdTitle">
+    <div class="modal-top">
+      <div>
+        <small style="color:#00a9d6;font-weight:bold">JOB DESCRIPTION</small>
+        <h2 id="jdTitle"></h2>
+      </div>
+      <button class="close" onclick="closeJD()">Close ✕</button>
+    </div>
+    <div class="jd-content" id="jdContent"></div>
+    <div class="modal-footer">
+      <button class="primary" id="jdApplyButton">Apply Now →</button>
+    </div>
   </div>
 </div>
 
-<!-- Candidate application window -->
-<div class="modal" id="applyModal" role="dialog" aria-modal="true" aria-labelledby="applyTitle">
-  <div class="modal-dialog">
-    <button class="modal-close" type="button" data-close="applyModal" aria-label="Close">×</button>
-    <div class="eyebrow">FORNAXTECH CAREERS</div>
-    <h2 id="applyTitle">Let's build your future.</h2>
-    <p>Complete the form below to express your interest in this opportunity.</p>
-
-   
-<iframe
-  src="https://tally.so/embed/GezXYe?alignLeft=1&hideTitle=1&transparentBackground=1"
-  width="100%"
-  height="900"
-  frameborder="0"
-  marginheight="0"
-  marginwidth="0"
-  title="FornaxTech Job Application Form">
-</iframe>
-
+<!-- TALLY APPLICATION WINDOW -->
+<div class="modal-backdrop" id="applyBackdrop">
+  <div class="modal tally-modal" role="dialog" aria-modal="true" aria-labelledby="applyTitle">
+    <div class="modal-top">
+      <div>
+        <small style="color:#00a9d6;font-weight:bold">FORNAXTECH CAREERS</small>
+        <h2 id="applyTitle">Job Application</h2>
+      </div>
+      <button class="close" onclick="closeApplication()">Close ✕</button>
+    </div>
+    <iframe
+      id="tallyFrame"
+      class="tally-frame"
+      title="FornaxTech Job Application Form"
+      loading="lazy"
+      allow="fullscreen">
+    </iframe>
+    <p class="tally-note">
+      Complete all required fields and submit your application using the form above.
+    </p>
   </div>
 </div>
 
 <script>
+const TALLY_BASE =
+  "https://tally.so/embed/GezXYe?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1";
 
 const jobs = [
-  {
-    id: 1,
-    title: "Lead ServiceNow Developer",
-    category: "ServiceNow",
-    locations: ["Bangalore", "Hyderabad"],
-    experience: "8+ years overall; 5+ years relevant",
-    summary: "Lead hands-on ServiceNow development and technical delivery across relevant platform modules.",
-    responsibilities: [
-      "Lead hands-on ServiceNow development and technical delivery.",
-      "Design, develop, configure and customize ServiceNow applications.",
-      "Work on relevant ServiceNow modules including ITOM, ITAM, HRSD and CSM.",
-      "Develop and maintain business rules, client scripts, script includes, workflows and integrations.",
-      "Participate in technical design, solution implementation and code reviews.",
-      "Troubleshoot complex platform issues and provide technical solutions.",
-      "Work closely with stakeholders, functional teams and developers.",
-      "Ensure development quality, performance and maintainability.",
-      "Support technical discussions and guide team members."
-    ],
-    requirements: [
-      "8+ years of total professional experience.",
-      "Minimum 5 years of relevant ServiceNow experience.",
-      "Strong hands-on ServiceNow development experience.",
-      "Experience in one or more relevant modules: ITOM, HRSD, ITAM or CSM.",
-      "Good understanding of ServiceNow scripting and configuration.",
-      "Experience with integrations and workflow development.",
-      "Strong debugging and problem-solving skills.",
-      "Ability to independently manage technical deliverables."
-    ]
-  },
-  {
-    id: 2,
-    title: "ServiceNow Technical Architect – HRSD",
-    category: "ServiceNow",
-    locations: ["Bangalore", "Hyderabad"],
-    experience: "12+ years",
-    summary: "Own technical architecture, solution design and implementation guidance for ServiceNow HRSD solutions.",
-    responsibilities: [
-      "Define and own technical architecture for ServiceNow HRSD implementations.",
-      "Translate business requirements into scalable technical solutions.",
-      "Design HR workflows, employee service experiences and case management solutions.",
-      "Guide platform configuration, customization and development.",
-      "Provide technical direction to developers and implementation teams.",
-      "Review technical designs, scripts and integrations.",
-      "Ensure platform performance, scalability and maintainability.",
-      "Work with business stakeholders and delivery teams.",
-      "Identify technical risks and recommend appropriate solutions."
-    ],
-    requirements: [
-      "12+ years of professional experience.",
-      "Strong ServiceNow platform knowledge.",
-      "Hands-on HRSD implementation and architecture experience.",
-      "Experience with ServiceNow scripting and configuration.",
-      "Understanding of integrations and workflow automation.",
-      "Strong technical design and solution architecture capabilities.",
-      "Experience providing technical guidance to development teams."
-    ]
-  },
-  {
-    id: 3,
-    title: "ServiceNow Technical Architect – ITOM",
-    category: "ServiceNow",
-    locations: ["Bangalore", "Hyderabad"],
-    experience: "12+ years",
-    summary: "Lead architecture and technical design for enterprise ServiceNow ITOM solutions.",
-    responsibilities: [
-      "Own technical architecture and solution design for ServiceNow ITOM.",
-      "Lead technical implementation of ITOM solutions.",
-      "Design and guide Discovery and CMDB implementations.",
-      "Establish technical standards and implementation best practices.",
-      "Guide integrations and platform configurations.",
-      "Review technical solutions and development deliverables.",
-      "Troubleshoot complex ITOM and platform issues.",
-      "Collaborate with stakeholders, developers and delivery teams.",
-      "Ensure scalability, performance and maintainability."
-    ],
-    requirements: [
-      "12+ years of professional experience.",
-      "Strong ServiceNow ITOM architecture experience.",
-      "Experience with Discovery and CMDB.",
-      "Understanding of ITOM implementation and configuration.",
-      "Knowledge of integrations and ServiceNow platform capabilities.",
-      "Strong technical leadership and solution design skills."
-    ]
-  },
-  {
-    id: 4,
-    title: "Senior ServiceNow Developer – HRSD",
-    category: "ServiceNow",
-    locations: ["Bangalore", "Hyderabad"],
-    experience: "7+ years overall; 3+ years hands-on relevant",
-    summary: "Develop, configure and enhance ServiceNow HRSD applications and workflows.",
-    responsibilities: [
-      "Develop and customize ServiceNow HRSD applications.",
-      "Configure HR services, workflows and case management functionality.",
-      "Develop business rules, client scripts and script includes.",
-      "Build and maintain integrations.",
-      "Troubleshoot technical issues and implement enhancements.",
-      "Participate in technical discussions and solution design.",
-      "Work closely with functional teams and stakeholders.",
-      "Follow development standards and best practices.",
-      "Support testing and deployment activities."
-    ],
-    requirements: [
-      "7+ years of overall professional experience.",
-      "Minimum 3 years of hands-on relevant ServiceNow experience.",
-      "Hands-on ServiceNow development experience.",
-      "Strong HRSD module experience.",
-      "ServiceNow scripting and configuration knowledge.",
-      "Understanding of workflows and integrations.",
-      "Strong debugging and problem-solving skills."
-    ]
-  },
-  {
-    id: 5,
-    title: "Senior ServiceNow Developer – ITOM",
-    category: "ServiceNow",
-    locations: ["Bangalore", "Hyderabad"],
-    experience: "7+ years overall; 3+ years hands-on relevant",
-    summary: "Develop and enhance ServiceNow ITOM capabilities, including Discovery and CMDB.",
-    responsibilities: [
-      "Develop and configure ServiceNow ITOM solutions.",
-      "Work on Discovery and CMDB implementations.",
-      "Develop scripts, workflows and integrations.",
-      "Configure and enhance platform functionality.",
-      "Troubleshoot technical issues and resolve defects.",
-      "Participate in technical design and development discussions.",
-      "Collaborate with implementation and functional teams.",
-      "Support testing, deployment and production enhancements."
-    ],
-    requirements: [
-      "7+ years of overall professional experience.",
-      "Minimum 3 years of hands-on relevant ServiceNow experience.",
-      "Strong hands-on ServiceNow development experience.",
-      "Relevant ITOM experience.",
-      "Knowledge of Discovery and CMDB.",
-      "ServiceNow scripting and configuration.",
-      "Understanding of platform integrations.",
-      "Strong debugging and problem-solving skills."
-    ]
-  },
-  {
-    id: 6,
-    title: "Senior Appian Developer – DocCenter & AI Assist",
-    category: "Appian",
-    locations: ["Bangalore", "Hyderabad"],
-    experience: "Senior-level Appian development experience",
-    summary: "Dedicated Appian development role focused on DocCenter and AI Assist. Healthcare client experience and hands-on Appian DocCenter experience are mandatory.",
-    responsibilities: [
-      "Develop and enhance Appian DocCenter applications.",
-      "Build and maintain document-centric workflows.",
-      "Work on Appian process models and application components.",
-      "Develop document processing and validation functionality.",
-      "Work on AI Assist capabilities and AI-driven document workflows.",
-      "Integrate Appian applications with external systems.",
-      "Troubleshoot technical issues and resolve defects.",
-      "Participate in solution design and technical implementation.",
-      "Ensure application quality and maintainability.",
-      "Work with document extraction, validation and processing requirements."
-    ],
-    requirements: [
-      "Strong hands-on Appian development experience.",
-      "Healthcare client experience is mandatory.",
-      "Hands-on Appian DocCenter experience is mandatory.",
-      "Experience with document management and document-centric workflows.",
-      "Knowledge of Appian process models and integrations.",
-      "Exposure to AI Assist and AI-related workflow capabilities.",
-      "Understanding of document extraction and validation concepts."
-    ]
-  },
-  {
-    id: 7,
-    title: "Appian QA Engineer – DocCenter & AI Assist",
-    category: "Appian",
-    locations: ["Bangalore", "Hyderabad"],
-    experience: "Experienced Appian QA professional",
-    summary: "Two dedicated QA positions for functional, integration and regression testing of Appian DocCenter and AI Assist solutions.",
-    responsibilities: [
-      "Perform functional testing of Appian DocCenter applications.",
-      "Execute integration testing across document-centric workflows.",
-      "Conduct regression testing for application enhancements.",
-      "Validate document upload, processing and workflow functionality.",
-      "Test document extraction and AI-assisted validation capabilities.",
-      "Verify data accuracy and business rule execution.",
-      "Validate end-to-end document processing scenarios.",
-      "Prepare and maintain test cases, test scenarios and test evidence.",
-      "Identify, document and track defects.",
-      "Work closely with Appian developers and business stakeholders.",
-      "Support defect retesting and regression cycles.",
-      "Ensure application functionality meets business requirements."
-    ],
-    requirements: [
-      "Appian QA experience.",
-      "Experience in functional, integration and regression testing.",
-      "Understanding of document-centric business processes.",
-      "Knowledge of Appian DocCenter workflows.",
-      "Understanding of AI-assisted document processing and validation.",
-      "Strong test case preparation and defect reporting skills.",
-      "Good analytical and problem-solving abilities."
-    ]
-  }
+{
+ id:1,
+ title:"Lead ServiceNow Developer",
+ category:"ServiceNow",
+ locations:["Bangalore","Hyderabad"],
+ experience:"8+ years overall | 5+ years relevant",
+ summary:"Lead hands-on ServiceNow development and technical delivery across enterprise platform modules.",
+ skills:["ITOM","HRSD","ITAM","CSM"],
+ responsibilities:[
+  "Lead hands-on ServiceNow development, configuration and technical delivery.",
+  "Design and develop workflows, business rules, client scripts and integrations.",
+  "Work on relevant modules such as ITOM, HRSD, ITAM or CSM.",
+  "Collaborate with stakeholders and technical teams to translate requirements into solutions.",
+  "Review code quality, troubleshoot issues and support platform enhancements.",
+  "Guide developers and contribute to technical decisions."
+ ],
+ requirements:[
+  "8+ years of overall IT experience.",
+  "At least 5+ years of relevant hands-on ServiceNow experience.",
+  "Strong development experience in one or more of ITOM, HRSD, ITAM or CSM.",
+  "Experience with scripting, integrations, workflows and ServiceNow configuration.",
+  "Strong troubleshooting, communication and technical ownership."
+ ]
+},
+{
+ id:2,
+ title:"ServiceNow Technical Architect – HRSD",
+ category:"ServiceNow",
+ locations:["India"],
+ experience:"12+ years",
+ summary:"Own technical architecture and solution design for ServiceNow HR Service Delivery implementations.",
+ skills:["HRSD","ServiceNow Architecture","Integrations"],
+ responsibilities:[
+  "Own end-to-end technical architecture for ServiceNow HRSD solutions.",
+  "Design scalable HR services, case management and employee workflows.",
+  "Define integrations, data flows, security and platform architecture.",
+  "Provide technical direction to developers and implementation teams.",
+  "Review designs, code quality and solution performance.",
+  "Work with stakeholders to translate business needs into technical solutions."
+ ],
+ requirements:[
+  "12+ years of relevant IT and ServiceNow experience.",
+  "Strong hands-on technical architecture experience in HRSD.",
+  "Experience with HR services, case management and employee workflows.",
+  "Strong understanding of ServiceNow integrations, security and platform design.",
+  "Ability to lead technical discussions and guide delivery teams."
+ ]
+},
+{
+ id:3,
+ title:"ServiceNow Technical Architect – ITOM",
+ category:"ServiceNow",
+ locations:["India"],
+ experience:"12+ years",
+ summary:"Lead technical architecture and solution design for ServiceNow IT Operations Management.",
+ skills:["ITOM","Discovery","CMDB","Service Mapping"],
+ responsibilities:[
+  "Own technical architecture for ServiceNow ITOM solutions.",
+  "Design and guide implementations involving Discovery, CMDB and related ITOM capabilities.",
+  "Define integrations, data architecture and platform design standards.",
+  "Guide technical teams through complex implementation and troubleshooting.",
+  "Review technical solutions for scalability, performance and maintainability.",
+  "Collaborate with stakeholders on architecture and delivery decisions."
+ ],
+ requirements:[
+  "12+ years of relevant IT and ServiceNow experience.",
+  "Strong technical architecture experience in ServiceNow ITOM.",
+  "Hands-on understanding of Discovery, CMDB and ITOM capabilities.",
+  "Experience with integrations, platform architecture and technical governance.",
+  "Strong leadership and stakeholder communication skills."
+ ]
+},
+{
+ id:4,
+ title:"Senior ServiceNow Developer – HRSD",
+ category:"ServiceNow",
+ locations:["India"],
+ experience:"7+ years overall | 3+ years relevant",
+ summary:"Develop and enhance ServiceNow HRSD solutions with strong hands-on platform experience.",
+ skills:["HRSD","ServiceNow Development","Integrations"],
+ responsibilities:[
+  "Develop and configure ServiceNow HRSD applications and workflows.",
+  "Build business rules, client scripts, UI policies and integrations.",
+  "Work on HR services, employee workflows and case management.",
+  "Troubleshoot defects and deliver platform enhancements.",
+  "Collaborate with architects, business teams and other developers.",
+  "Maintain development quality and technical documentation."
+ ],
+ requirements:[
+  "7+ years of overall IT experience.",
+  "At least 3+ years of hands-on relevant ServiceNow development experience.",
+  "Strong practical experience in HRSD.",
+  "Knowledge of ServiceNow scripting, workflows and integrations.",
+  "Good troubleshooting and communication skills."
+ ]
+},
+{
+ id:5,
+ title:"Senior ServiceNow Developer – ITOM",
+ category:"ServiceNow",
+ locations:["India"],
+ experience:"7+ years overall | 3+ years relevant",
+ summary:"Build and support ServiceNow ITOM capabilities with strong hands-on development experience.",
+ skills:["ITOM","Discovery","CMDB","ServiceNow Development"],
+ responsibilities:[
+  "Develop and configure ServiceNow ITOM solutions.",
+  "Work on Discovery, CMDB and related ITOM capabilities.",
+  "Build and maintain scripts, workflows and integrations.",
+  "Troubleshoot discovery, configuration and platform issues.",
+  "Work with technical teams to deliver platform improvements.",
+  "Follow development standards and maintain technical documentation."
+ ],
+ requirements:[
+  "7+ years of overall IT experience.",
+  "At least 3+ years of hands-on relevant ServiceNow development experience.",
+  "Strong practical experience in ITOM.",
+  "Knowledge of Discovery, CMDB and ServiceNow scripting.",
+  "Good troubleshooting and collaboration skills."
+ ]
+},
+{
+ id:6,
+ title:"Senior Appian Developer – DocCenter & AI Assist",
+ category:"Appian",
+ locations:["India"],
+ experience:"Relevant Appian development experience",
+ summary:"Dedicated Appian development role for healthcare-focused DocCenter and AI Assist solutions.",
+ skills:["Appian DocCenter","AI Assist","Healthcare","AI Skills"],
+ responsibilities:[
+  "Develop and enhance Appian DocCenter and AI Assist solutions.",
+  "Build document-centric workflows and business process models.",
+  "Work with AI Skills and LLM-based document extraction and validation.",
+  "Handle document data such as purchase orders, quotes, contracts and customer information.",
+  "Own upgrade activities, dependency mapping, rollback planning and recovery.",
+  "Collaborate with healthcare client stakeholders and delivery teams."
+ ],
+ requirements:[
+  "Hands-on Appian DocCenter experience is mandatory.",
+  "Healthcare client experience is mandatory.",
+  "Strong Appian development and process model experience.",
+  "Understanding of document processing, AI Skills and AI-assisted workflows.",
+  "Experience with integrations, troubleshooting and upgrade ownership.",
+  "100% dedicated allocation. 2 positions."
+ ]
+},
+{
+ id:7,
+ title:"Appian QA Engineer – DocCenter & AI Assist",
+ category:"Appian",
+ locations:["India"],
+ experience:"Relevant Appian QA experience",
+ summary:"Dedicated QA role for functional, integration and regression testing of Appian DocCenter and AI Assist solutions.",
+ skills:["Appian QA","DocCenter","AI Assist","Testing"],
+ responsibilities:[
+  "Plan and execute functional, integration and regression testing.",
+  "Validate document-centric business processes and workflows.",
+  "Test Appian DocCenter and AI Assist functionality.",
+  "Validate document extraction, AI-assisted results and data accuracy.",
+  "Create test scenarios, test cases and defect reports.",
+  "Work closely with developers and business stakeholders to resolve defects."
+ ],
+ requirements:[
+  "Experience in QA testing for Appian applications.",
+  "Understanding of document-centric business processes.",
+  "Experience with functional, integration and regression testing.",
+  "Ability to validate AI-assisted document processing and data outputs.",
+  "Strong defect reporting and communication skills.",
+  "100% dedicated allocation. 2 positions."
+ ]
+}
 ];
 
-
 const jobGrid = document.getElementById("jobGrid");
-const searchInput = document.getElementById("jobSearch");
-const locationFilter = document.getElementById("locationFilter");
-const noResults = document.getElementById("noResults");
+const emptyMessage = document.getElementById("emptyMessage");
 
-function renderJobs() {
-  const search = searchInput.value.trim().toLowerCase();
-  const location = locationFilter.value;
+function renderJobs(){
+  const search = document.getElementById("searchInput").value.toLowerCase().trim();
+  const category = document.getElementById("categoryFilter").value;
+  const location = document.getElementById("locationFilter").value;
 
-  const filtered = jobs.filter(job => {
+  const filtered = jobs.filter(job=>{
     const searchable = [
-      job.title, job.category, job.summary,
-      job.experience, ...job.locations
+      job.title,job.category,job.summary,
+      job.experience,...job.skills,
+      ...job.responsibilities,...job.requirements
     ].join(" ").toLowerCase();
 
-    const matchesSearch = searchable.includes(search);
-    const matchesLocation = !location || job.locations.includes(location);
-    return matchesSearch && matchesLocation;
+    const matchesSearch = !search || searchable.includes(search);
+    const matchesCategory = !category || job.category === category;
+    const matchesLocation = !location ||
+      job.locations.includes(location) ||
+      job.locations.includes("India");
+
+    return matchesSearch && matchesCategory && matchesLocation;
   });
 
-  jobGrid.innerHTML = filtered.map(job => `
-    <article class="job-card">
-      <span class="job-type">${job.category}</span>
+  jobGrid.innerHTML = "";
+  jobGrid.appendChild(emptyMessage);
+  emptyMessage.style.display = filtered.length ? "none" : "block";
+
+  filtered.forEach(job=>{
+    const card = document.createElement("article");
+    card.className = "job-card";
+    card.innerHTML = `
+      <span class="job-category">${job.category}</span>
       <h3>${job.title}</h3>
-      <p>${job.summary}</p>
       <div class="job-meta">
-        <div>Experience: ${job.experience}</div>
-        <div>Location: ${job.locations.join(" / ")}</div>
+        <span>${job.locations.join(" / ")}</span>
+        <span>${job.experience}</span>
+        <span>Full Time</span>
       </div>
+      <p>${job.summary}</p>
+      <ul>
+        ${job.skills.slice(0,4).map(skill=>`<li>${skill}</li>`).join("")}
+      </ul>
       <div class="job-actions">
-        <button class="btn btn-outline" type="button" data-job-details="${job.id}">View JD</button>
-        <button class="btn btn-primary" type="button" data-job-apply="${job.id}">Apply Now</button>
+        <button class="secondary" data-view="${job.id}">View Full JD</button>
+        <button class="apply-btn" data-apply="${job.id}">Apply Now →</button>
       </div>
-    </article>
-  `).join("");
+    `;
+    jobGrid.appendChild(card);
+  });
 
-  noResults.style.display = filtered.length ? "none" : "block";
+  jobGrid.querySelectorAll("[data-view]").forEach(button=>{
+    button.addEventListener("click",()=>openJD(Number(button.dataset.view)));
+  });
+  jobGrid.querySelectorAll("[data-apply]").forEach(button=>{
+    button.addEventListener("click",()=>openApplication(Number(button.dataset.apply)));
+  });
 }
 
-function openModal(id) {
-  document.getElementById(id).classList.add("open");
-  document.body.style.overflow = "hidden";
-}
+function openJD(id){
+  const job = jobs.find(item=>item.id===id);
+  if(!job) return;
 
-function closeModal(id) {
-  document.getElementById(id).classList.remove("open");
-  if (!document.querySelector(".modal.open")) {
-    document.body.style.overflow = "";
-  }
-}
-
-function showJobDetails(jobId) {
-  const job = jobs.find(item => item.id === Number(jobId));
-  if (!job) return;
-
-  document.getElementById("jobTitle").textContent = job.title;
-  document.getElementById("jobMeta").textContent =
-    `${job.experience} | ${job.locations.join(" / ")}`;
-
-  document.getElementById("jobDescription").innerHTML = `
-    <h3>Role Summary</h3>
+  document.getElementById("jdTitle").textContent = job.title;
+  document.getElementById("jdContent").innerHTML = `
+    <p><strong>Company:</strong> FornaxTech</p>
+    <p><strong>Category:</strong> ${job.category}</p>
+    <p><strong>Location:</strong> ${job.locations.join(" / ")}</p>
+    <p><strong>Experience:</strong> ${job.experience}</p>
     <p>${job.summary}</p>
-    <h3>Key Responsibilities</h3>
-    <ul>${job.responsibilities.map(item => `<li>${item}</li>`).join("")}</ul>
+    <h3>Key Skills</h3>
+    <p>${job.skills.join(" • ")}</p>
+    <h3>Responsibilities</h3>
+    <ul>${job.responsibilities.map(item=>`<li>${item}</li>`).join("")}</ul>
     <h3>Required Experience and Skills</h3>
-    <ul>${job.requirements.map(item => `<li>${item}</li>`).join("")}</ul>
+    <ul>${job.requirements.map(item=>`<li>${item}</li>`).join("")}</ul>
   `;
 
-  document.getElementById("applyFromJD").dataset.jobId = job.id;
-  openModal("jobModal");
+  document.getElementById("jdApplyButton").onclick = ()=>{
+    closeJD();
+    openApplication(id);
+  };
+
+  document.getElementById("jdBackdrop").classList.add("show");
+  document.body.style.overflow="hidden";
 }
 
-function showApplication(jobId) {
-  const job = jobs.find(item => item.id === Number(jobId));
-  if (!job) return;
-
-  document.getElementById("selectedJob").value = job.title;
-  closeModal("jobModal");
-  openModal("applyModal");
+function closeJD(){
+  document.getElementById("jdBackdrop").classList.remove("show");
+  document.body.style.overflow="";
 }
 
-jobGrid.addEventListener("click", event => {
-  const detailsButton = event.target.closest("[data-job-details]");
-  const applyButton = event.target.closest("[data-job-apply]");
+function openApplication(id){
+  const job = jobs.find(item=>item.id===id);
+  if(!job) return;
 
-  if (detailsButton) showJobDetails(detailsButton.dataset.jobDetails);
-  if (applyButton) showApplication(applyButton.dataset.jobApply);
+  document.getElementById("applyTitle").textContent =
+    "Apply for: " + job.title;
+
+  const frame = document.getElementById("tallyFrame");
+  frame.src = TALLY_BASE + "&jobTitle=" + encodeURIComponent(job.title);
+
+  document.getElementById("applyBackdrop").classList.add("show");
+  document.body.style.overflow="hidden";
+}
+
+function closeApplication(){
+  document.getElementById("applyBackdrop").classList.remove("show");
+  document.getElementById("tallyFrame").src="";
+  document.body.style.overflow="";
+}
+
+document.getElementById("searchInput").addEventListener("input",renderJobs);
+document.getElementById("categoryFilter").addEventListener("change",renderJobs);
+document.getElementById("locationFilter").addEventListener("change",renderJobs);
+
+document.getElementById("jdBackdrop").addEventListener("click",event=>{
+  if(event.target.id==="jdBackdrop") closeJD();
+});
+document.getElementById("applyBackdrop").addEventListener("click",event=>{
+  if(event.target.id==="applyBackdrop") closeApplication();
 });
 
-document.getElementById("applyFromJD").addEventListener("click", event => {
-  showApplication(event.currentTarget.dataset.jobId);
-});
-
-document.querySelectorAll("[data-close]").forEach(button => {
-  button.addEventListener("click", () => closeModal(button.dataset.close));
-});
-
-document.querySelectorAll(".modal").forEach(modal => {
-  modal.addEventListener("click", event => {
-    if (event.target === modal) closeModal(modal.id);
-  });
-});
-
-document.addEventListener("keydown", event => {
-  if (event.key === "Escape") {
-    document.querySelectorAll(".modal.open").forEach(modal => closeModal(modal.id));
+document.addEventListener("keydown",event=>{
+  if(event.key==="Escape"){
+    closeJD();
+    closeApplication();
   }
 });
 
-searchInput.addEventListener("input", renderJobs);
-locationFilter.addEventListener("change", renderJobs);
-
-const noticePeriod = document.getElementById("noticePeriod");
-const lwdField = document.getElementById("lwdField");
-const lwdInput = document.getElementById("lastWorkingDay");
-
-noticePeriod.addEventListener("change", () => {
-  const serving = noticePeriod.value === "Serving Notice Period";
-  lwdField.hidden = !serving;
-  lwdInput.required = serving;
-  if (!serving) lwdInput.value = "";
-});
-
-
-document.getElementById("candidateApplication").addEventListener("submit", event => {
-  event.preventDefault();
-
-  const form = event.target;
-  const formData = new FormData(form);
-  const details = [];
-
-  formData.forEach((value, key) => {
-    if (value instanceof File) {
-      if (value.name) {
-        details.push("Resume selected: " + value.name);
-      }
-    } else {
-      details.push(key + ": " + value);
-    }
-  });
-
-  const subject = encodeURIComponent("New Job Application - FornaxTech");
-  const body = encodeURIComponent(
-    "New candidate application received:\n\n" + details.join("\n") +
-    "\n\nPlease find the candidate's resume attached manually."
-  );
-
-  window.location.href =
-    "mailto:tina.sj@fornaxtech.com?subject=" + subject + "&body=" + body;
-});
-
-
 document.getElementById("year").textContent = new Date().getFullYear();
-
 renderJobs();
 </script>
 </body>
