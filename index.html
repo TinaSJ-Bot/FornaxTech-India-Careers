@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FornaxTech | India Careers</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6fa;
+  color: #243247;
+}
+
+header {
+  background: #142b48;
+  color: white;
+  padding: 25px 8%;
+}
+
+header h2 {
+  margin: 0;
+  font-size: 25px;
+}
+
+.hero {
+  background: #142b48;
+  color: white;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.hero h1 {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  color: #d6e1ef;
+}
+
+.search {
+  width: 90%;
+  max-width: 650px;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.job {
+  background: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px #0000000d;
+}
+
+.job h2 {
+  color: #142b48;
+  margin-top: 0;
+}
+
+.details {
+  color: #68778a;
+  font-size: 14px;
+  margin: 12px 0;
+}
+
+.tag {
+  display: inline-block;
+  background: #eaf1fa;
+  color: #24558b;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin: 4px;
+}
+
+button {
+  background: #1769aa;
+  color: white;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+button:hover {
+  background: #104d80;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #142b48;
+  color: white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>FornaxTech</h2>
+  <p>India Careers</p>
+</header>
+
+<section class="hero">
+  <h1>Find Your Next Opportunity</h1>
+  <p>Explore exciting career opportunities with FornaxTech India.</p>
+  <input
+    class="search"
+    type="text"
+    id="search"
+    placeholder="Search by job title, skills or location..."
+    onkeyup="searchJobs()">
+</section>
+
+<div class="container">
+
+  <h2>Current Job Openings</h2>
+  <p>Explore our latest opportunities in India.</p>
+
+  <div class="job">
+    <h2>ServiceNow Technical Lead</h2>
+    <div class="details">India | 8+ Years | Full Time</div>
+    <span class="tag">ServiceNow</span>
+    <span class="tag">ITOM</span>
+    <span class="tag">HRSD</span>
+    <p>Looking for experienced ServiceNow professionals with strong technical and development experience.</p>
+    <button onclick="showJD('jd1')">View Full JD</button>
+    <div id="jd1" hidden>
+      <p>Responsibilities: ServiceNow development, platform customisation, integrations and technical leadership.</p>
+    </div>
+  </div>
+
+  <div class="job">
+    <h2>Senior Appian Developer</h2>
+    <div class="details">India | 5+ Years | Full Time</div>
+    <span class="tag">Appian</span>
+    <span class="tag">DocCenter</span>
+    <span class="tag">AI</span>
+    <p>Looking for experienced Appian developers with hands-on DocCenter and AI Assist experience.</p>
+    <button onclick="showJD('jd2')">View Full JD</button>
+    <div id="jd2" hidden>
+      <p>Responsibilities: Appian application development, DocCenter, AI Skills and integrations.</p>
+    </div>
+  </div>
+
+  <div class="job">
+    <h2>Forward Deployed Engineer</h2>
+    <div class="details">India | 8+ Years | Full Time</div>
+    <span class="tag">Python</span>
+    <span class="tag">React</span>
+    <span class="tag">AI / LLM</span>
+    <p>Looking for full-stack engineers with hands-on experience in AI, Python and React.</p>
+    <button onclick="showJD('jd3')">View Full JD</button>
+    <div id="jd3" hidden>
+      <p>Responsibilities: Build AI-powered solutions, integrate LLM APIs and deliver customer-facing applications.</p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 FornaxTech | India Careers</p>
+</footer>
+
+<script>
+function searchJobs() {
+  let value = document.getElementById("search").value.toLowerCase();
+  let jobs = document.getElementsByClassName("job");
+
+  for (let job of jobs) {
+    job.style.display = job.innerText.toLowerCase().includes(value)
+      ? "block" : "none";
+  }
+}
+
+function showJD(id) {
+  let section = document.getElementById(id);
+  section.hidden = !section.hidden;
+}
+</script>
+
+</body>
+</html>
