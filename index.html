@@ -817,10 +817,34 @@ noticePeriod.addEventListener("change", () => {
   if (!serving) lwdInput.value = "";
 });
 
+
 document.getElementById("candidateApplication").addEventListener("submit", event => {
   event.preventDefault();
-  alert("Thank you for your interest in FornaxTech! The application form is currently a preview. Secure application submission and resume upload will be connected next.");
+
+  const form = event.target;
+  const formData = new FormData(form);
+  const details = [];
+
+  formData.forEach((value, key) => {
+    if (value instanceof File) {
+      if (value.name) {
+        details.push("Resume selected: " + value.name);
+      }
+    } else {
+      details.push(key + ": " + value);
+    }
+  });
+
+  const subject = encodeURIComponent("New Job Application - FornaxTech");
+  const body = encodeURIComponent(
+    "New candidate application received:\n\n" + details.join("\n") +
+    "\n\nPlease find the candidate's resume attached manually."
+  );
+
+  window.location.href =
+    "mailto:tina.sj@fornaxtech.com?subject=" + subject + "&body=" + body;
 });
+
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
