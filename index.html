@@ -1,461 +1,172 @@
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FornaxTech | India Careers</title>
-
-<style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  font-family: Arial, sans-serif;
-  background: #f5f7fb;
-  color: #26364a;
-}
-
-nav {
-  background: #102944;
-  color: white;
-  padding: 20px 8%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.logo {
-  font-size: 25px;
-  font-weight: bold;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin-left: 22px;
-  font-size: 14px;
-}
-
-.hero {
-  background: linear-gradient(120deg, #102944, #245b85);
-  color: white;
-  text-align: center;
-  padding: 85px 20px;
-}
-
-.hero h1 {
-  font-size: 42px;
-  margin-bottom: 18px;
-}
-
-.hero p {
-  color: #dce8f3;
-  font-size: 17px;
-  margin-bottom: 30px;
-}
-
-.search-box {
-  background: white;
-  max-width: 750px;
-  margin: auto;
-  padding: 10px;
-  border-radius: 9px;
-  display: flex;
-  gap: 10px;
-}
-
-.search-box input,
-.search-box select {
-  flex: 1;
-  min-width: 0;
-  padding: 13px;
-  border: none;
-  outline: none;
-  font-size: 14px;
-}
-
-.search-box button {
-  background: #1681c4;
-  color: white;
-  border: none;
-  padding: 13px 22px;
-  border-radius: 6px;
-  cursor: pointer;
-}
-
-.container {
-  max-width: 1100px;
-  margin: 55px auto;
-  padding: 0 20px;
-}
-
-.heading {
-  margin-bottom: 28px;
-}
-
-.heading h2 {
-  font-size: 29px;
-  color: #102944;
-  margin-bottom: 10px;
-}
-
-.heading p {
-  color: #718096;
-}
-
-.job-card {
-  background: white;
-  border: 1px solid #e5eaf0;
-  border-radius: 12px;
-  padding: 27px;
-  margin-bottom: 20px;
-  transition: 0.2s;
-}
-
-.job-card:hover {
-  box-shadow: 0 8px 25px #10294412;
-  transform: translateY(-2px);
-}
-
-.job-card h3 {
-  color: #173e61;
-  font-size: 21px;
-  margin-bottom: 12px;
-}
-
-.job-info {
-  color: #718096;
-  font-size: 14px;
-  margin-bottom: 17px;
-}
-
-.tag {
-  display: inline-block;
-  background: #eaf3fa;
-  color: #24618b;
-  padding: 7px 12px;
-  border-radius: 20px;
-  font-size: 12px;
-  margin: 3px;
-}
-
-.job-card p {
-  color: #58677a;
-  line-height: 1.7;
-  margin: 15px 0;
-}
-
-.actions {
-  display: flex;
-  gap: 12px;
-  margin-top: 18px;
-}
-
-.btn {
-  padding: 11px 19px;
-  border-radius: 6px;
-  border: none;
-  cursor: pointer;
-  font-size: 14px;
-  font-weight: bold;
-}
-
-.view {
-  background: #eaf1f8;
-  color: #174c78;
-}
-
-.apply {
-  background: #176ca8;
-  color: white;
-}
-
-.no-results {
-  display: none;
-  padding: 30px;
-  text-align: center;
-  color: #718096;
-  background: white;
-  border-radius: 10px;
-}
-
-footer {
-  background: #102944;
-  color: white;
-  text-align: center;
-  padding: 35px 15px;
-  line-height: 2;
-}
-
-/* Popup */
-
-.modal {
-  display: none;
-  position: fixed;
-  inset: 0;
-  background: #0009;
-  z-index: 10;
-  justify-content: center;
-  align-items: center;
-  padding: 20px;
-}
-
-.modal-content {
-  background: white;
-  padding: 30px;
-  border-radius: 12px;
-  max-width: 550px;
-  width: 100%;
-  max-height: 85vh;
-  overflow-y: auto;
-}
-
-.modal-content h2 {
-  color: #173e61;
-  margin-bottom: 18px;
-}
-
-.modal-content p {
-  line-height: 1.7;
-  color: #58677a;
-  margin-bottom: 15px;
-}
-
-.close {
-  float: right;
-  cursor: pointer;
-  font-size: 25px;
-  color: #777;
-}
-
-@media(max-width: 650px) {
-  nav {
-    flex-direction: column;
-    gap: 15px;
-  }
-
-  nav a {
-    margin: 0 6px;
-  }
-
-  .hero h1 {
-    font-size: 30px;
-  }
-
-  .search-box {
-    flex-direction: column;
-  }
-
-  .actions {
-    flex-wrap: wrap;
-  }
-}
-</style>
-</head>
-
-<body>
-
-<nav>
-  <div class="logo">FornaxTech</div>
-  <div>
-    <a href="#jobs">Open Jobs</a>
-    <a href="#about">About Us</a>
-    <a href="#contact">Contact</a>
+<div class="application-container">
+  <div class="application-header">
+    <span class="application-tag">FORNAXTECH CAREERS</span>
+    <h2>Let's build your future.</h2>
+    <p>Take the next step in your career. Tell us a little about yourself!</p>
   </div>
-</nav>
 
-<section class="hero">
-  <h1>Build Your Future With Us</h1>
-  <p>Discover exciting career opportunities at FornaxTech India.</p>
+  <form id="candidateApplication">
+    <h3>01. Personal Information</h3>
 
-  <div class="search-box">
-    <input type="text" id="keyword"
-      placeholder="Search job title or skills...">
+    <label>Full Name *</label>
+    <input type="text" name="fullName" placeholder="Enter your full name" required>
 
-    <select id="location">
-      <option value="">All Locations</option>
-      <option value="Bengaluru">Bengaluru</option>
-      <option value="Chennai">Chennai</option>
-      <option value="Hyderabad">Hyderabad</option>
-      <option value="India">Other India locations</option>
+    <label>Email Address *</label>
+    <input type="email" name="email" placeholder="name@example.com" required>
+
+    <label>Phone Number *</label>
+    <input type="tel" name="phone" placeholder="Enter your phone number" required>
+
+    <label>Preferred Location *</label>
+    <select name="location" required>
+      <option value="">Select location</option>
+      <option>Bangalore</option>
+      <option>Hyderabad</option>
     </select>
 
-    <button onclick="searchJobs()">Search</button>
-  </div>
-</section>
+    <label>LinkedIn Profile URL</label>
+    <input type="url" name="linkedin" placeholder="https://linkedin.com/in/your-profile">
 
-<section class="container" id="jobs">
+    <h3>02. Experience Details</h3>
 
-  <div class="heading">
-    <h2>Explore Career Opportunities</h2>
-    <p>Find the right opportunity and take the next step in your career.</p>
-  </div>
+    <label>Total Years of Experience *</label>
+    <input type="number" name="totalExperience" min="0" step="0.5" placeholder="e.g. 6" required>
 
-  <div id="jobList">
+    <label>Relevant Experience *</label>
+    <input type="text" name="relevantExperience" placeholder="e.g. 4 years in ServiceNow" required>
 
-    <div class="job-card"
-      data-keywords="servicenow technical lead itom hrsd csm itam"
-      data-location="Bengaluru">
+    <label>Notice Period *</label>
+    <select name="noticePeriod" id="noticePeriod" required>
+      <option value="">Select notice period</option>
+      <option>Immediate Joiner</option>
+      <option>15 Days</option>
+      <option>30 Days</option>
+      <option>60 Days</option>
+      <option>Serving Notice Period</option>
+    </select>
 
-      <h3>ServiceNow Technical Lead</h3>
-      <div class="job-info">India | Bengaluru | 8+ Years | Full Time</div>
-
-      <span class="tag">ServiceNow</span>
-      <span class="tag">ITOM</span>
-      <span class="tag">HRSD</span>
-      <span class="tag">ITAM</span>
-
-      <p>Looking for experienced ServiceNow professionals with strong hands-on technical development and leadership experience.</p>
-
-      <div class="actions">
-        <button class="btn view"
-          onclick="showJD('servicenow')">View Full JD</button>
-        <button class="btn apply"
-          onclick="applyJob('ServiceNow Technical Lead')">Apply Now</button>
-      </div>
+    <div id="lwdField" style="display:none;">
+      <label>Last Working Day (LWD) *</label>
+      <input type="date" name="lastWorkingDay" id="lastWorkingDay">
     </div>
 
-    <div class="job-card"
-      data-keywords="appian developer doccenter ai healthcare"
-      data-location="Chennai">
+    <h3>03. Compensation Details</h3>
 
-      <h3>Senior Appian Developer</h3>
-      <div class="job-info">India | Chennai | 5+ Years | Full Time</div>
+    <label>Current CTC (LPA) *</label>
+    <input type="number" name="currentCTC" min="0" step="0.1" placeholder="e.g. 12" required>
 
-      <span class="tag">Appian</span>
-      <span class="tag">DocCenter</span>
-      <span class="tag">AI Assist</span>
+    <label>Expected CTC (LPA) *</label>
+    <input type="number" name="expectedCTC" min="0" step="0.1" placeholder="e.g. 16" required>
 
-      <p>Seeking Appian developers with hands-on DocCenter experience and knowledge of AI-powered application development.</p>
+    <button type="submit" class="apply-submit">
+      Submit Application →
+    </button>
 
-      <div class="actions">
-        <button class="btn view"
-          onclick="showJD('appian')">View Full JD</button>
-        <button class="btn apply"
-          onclick="applyJob('Senior Appian Developer')">Apply Now</button>
-      </div>
-    </div>
-
-    <div class="job-card"
-      data-keywords="forward deployed engineer fde python react aws ai llm"
-      data-location="Bengaluru">
-
-      <h3>Forward Deployed Engineer</h3>
-      <div class="job-info">India | Bengaluru | 8+ Years | Full Time</div>
-
-      <span class="tag">Python</span>
-      <span class="tag">React</span>
-      <span class="tag">AWS</span>
-      <span class="tag">GenAI</span>
-
-      <p>Looking for full-stack engineers with hands-on experience in Python, React and customer-facing AI solutions.</p>
-
-      <div class="actions">
-        <button class="btn view"
-          onclick="showJD('fde')">View Full JD</button>
-        <button class="btn apply"
-          onclick="applyJob('Forward Deployed Engineer')">Apply Now</button>
-      </div>
-    </div>
-
-  </div>
-
-  <div class="no-results" id="noResults">
-    No matching jobs found. Try another search.
-  </div>
-
-</section>
-
-<section class="container" id="about">
-  <div class="heading">
-    <h2>About FornaxTech</h2>
-    <p>Explore career opportunities and grow your professional journey with our team.</p>
-  </div>
-</section>
-
-<section class="container" id="contact">
-  <div class="heading">
-    <h2>Interested in Joining Us?</h2>
-    <p>Explore our openings and apply for the opportunity that matches your skills.</p>
-  </div>
-</section>
-
-<footer>
-  <h3>FornaxTech | India Careers</h3>
-  <p>Explore. Apply. Grow.</p>
-  <p>© 2026 FornaxTech. All Rights Reserved.</p>
-</footer>
-
-<div class="modal" id="jdModal">
-  <div class="modal-content">
-    <span class="close" onclick="closeModal()">&times;</span>
-    <div id="jdContent"></div>
-  </div>
+    <p class="form-note">
+      Thank you for your interest in joining FornaxTech!
+    </p>
+  </form>
 </div>
 
+<style>
+.application-container {
+  max-width: 650px;
+  margin: 30px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 8px 35px rgba(20, 45, 90, 0.10);
+  font-family: Arial, sans-serif;
+  color: #172b4d;
+}
+.application-header {
+  background: linear-gradient(135deg, #102b55, #2875c7);
+  color: white;
+  padding: 30px;
+  border-radius: 14px;
+  margin-bottom: 25px;
+}
+.application-tag {
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: bold;
+  color: #b9dcff;
+}
+.application-header h2 {
+  font-size: 29px;
+  margin: 15px 0 8px;
+}
+.application-header p {
+  color: #e2edff;
+  line-height: 1.5;
+}
+#candidateApplication h3 {
+  color: #2165ad;
+  font-size: 17px;
+  margin: 28px 0 18px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e5edf7;
+}
+#candidateApplication label {
+  display: block;
+  font-weight: 600;
+  font-size: 13px;
+  margin: 17px 0 7px;
+}
+#candidateApplication input,
+#candidateApplication select {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d9e2ef;
+  border-radius: 8px;
+  background: #f9fbfe;
+  font-size: 14px;
+}
+#candidateApplication input:focus,
+#candidateApplication select:focus {
+  outline: none;
+  border-color: #2875c7;
+}
+.apply-submit {
+  width: 100%;
+  margin-top: 28px;
+  padding: 15px;
+  border: none;
+  border-radius: 9px;
+  background: #2165ad;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.apply-submit:hover {
+  background: #123f75;
+}
+.form-note {
+  text-align: center;
+  color: #718096;
+  font-size: 12px;
+  margin-top: 18px;
+}
+</style>
+
 <script>
-const descriptions = {
-  servicenow: {
-    title: "ServiceNow Technical Lead",
-    text: "Responsibilities include ServiceNow platform development, technical customisation, scripting, integrations and leading delivery. Relevant experience in ITOM, HRSD, ITAM or CSM is preferred."
-  },
-  appian: {
-    title: "Senior Appian Developer",
-    text: "Responsibilities include Appian application development, DocCenter implementation, process models, integrations and AI Skills. Healthcare domain experience and hands-on DocCenter experience are required for this requirement."
-  },
-  fde: {
-    title: "Forward Deployed Engineer",
-    text: "Responsibilities include developing customer-facing applications, Python and React development, API integrations and GenAI solutions using LLMs, AWS and modern development tools."
-  }
-};
+const noticePeriod = document.getElementById("noticePeriod");
+const lwdField = document.getElementById("lwdField");
+const lwdInput = document.getElementById("lastWorkingDay");
 
-function showJD(id) {
-  const job = descriptions[id];
-  document.getElementById("jdContent").innerHTML =
-    "<h2>" + job.title + "</h2><p>" + job.text + "</p>";
-  document.getElementById("jdModal").style.display = "flex";
-}
+noticePeriod.addEventListener("change", function () {
+  const serving = this.value === "Serving Notice Period";
+  lwdField.style.display = serving ? "block" : "none";
+  lwdInput.required = serving;
+  if (!serving) lwdInput.value = "";
+});
 
-function applyJob(title) {
-  document.getElementById("jdContent").innerHTML =
-    "<h2>Apply for " + title + "</h2>" +
-    "<p>Our online application form will be connected in the next development step. Please contact the recruitment team for now.</p>";
-  document.getElementById("jdModal").style.display = "flex";
-}
-
-function closeModal() {
-  document.getElementById("jdModal").style.display = "none";
-}
-
-function searchJobs() {
-  const keyword = document.getElementById("keyword").value.toLowerCase();
-  const location = document.getElementById("location").value.toLowerCase();
-  const cards = document.querySelectorAll(".job-card");
-  let count = 0;
-
-  cards.forEach(card => {
-    const matchesKeyword =
-      card.innerText.toLowerCase().includes(keyword) ||
-      card.dataset.keywords.includes(keyword);
-
-    const matchesLocation =
-      !location ||
-      card.dataset.location.toLowerCase() === location ||
-      location === "india";
-
-    card.style.display = matchesKeyword && matchesLocation ? "block" : "none";
-
-    if (matchesKeyword && matchesLocation) count++;
-  });
-
-  document.getElementById("noResults").style.display =
-    count === 0 ? "block" : "none";
-}
+document.getElementById("candidateApplication")
+.addEventListener("submit", function(event) {
+  event.preventDefault();
+  alert("Your application form is ready. We will connect submission to Google Sheets and recruitment email in the next step.");
+});
 </script>
-
-</body>
-</html>
